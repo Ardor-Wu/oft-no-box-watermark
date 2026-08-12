@@ -11,7 +11,7 @@ All commands below are placeholders that show the intended entry point, path sty
 
 ## 1. OFT attack: main transfer robustness curves
 
-Maps to the main OFT attack figures/tables comparing surrogate and victim watermarking methods.
+Maps to the main OFT attack figures/tables comparing surrogate and victim watermarking methods, Figure 4.
 
 ```bash
 PYTHONPATH="${REPO_ROOT}" python3 "${REPO_ROOT}/transfer_attack.py" \
@@ -25,7 +25,7 @@ PYTHONPATH="${REPO_ROOT}" python3 "${REPO_ROOT}/transfer_attack.py" \
 
 ## 2. Surrogate training: watermark model preparation
 
-Maps to the tables reporting surrogate/victim training configurations and clean decoding accuracy.
+Maps to the tables reporting surrogate/victim training configurations and clean decoding accuracy (appendix).
 
 ```bash
 PYTHONPATH="${REPO_ROOT}" python3 "${REPO_ROOT}/train_hidden.py" new \
@@ -38,7 +38,7 @@ PYTHONPATH="${REPO_ROOT}" python3 "${REPO_ROOT}/train_hidden.py" new \
 
 ## 3. Factor importance analysis: message, budget, and architecture sweeps
 
-Maps to factor-importance ablations over perturbation budget, architecture, message length, and aggregation mode.
+Maps to factor-importance ablations over perturbation budget, architecture, message length, and aggregation mode (appendix).
 
 ```bash
 PYTHONPATH="${REPO_ROOT}" python3 "${REPO_ROOT}/transfer_attack.py" \
@@ -54,7 +54,7 @@ PYTHONPATH="${REPO_ROOT}" python3 "${REPO_ROOT}/transfer_attack.py" \
 
 ## 4. Naive transfer: no-optimization baseline
 
-Maps to the no-optimization / naive transfer baseline table.
+Maps to the no-optimization / naive transfer baseline, Figure 3.
 
 ```bash
 PYTHONPATH="${REPO_ROOT}" python3 "${REPO_ROOT}/transfer_attack.py" \
@@ -69,7 +69,7 @@ PYTHONPATH="${REPO_ROOT}" python3 "${REPO_ROOT}/transfer_attack.py" \
 
 ## 5. Statistical significance: repeated seeds
 
-Maps to significance tests and confidence intervals computed from repeated attack seeds.
+Maps to significance tests and confidence intervals computed from repeated attack seeds (appendix).
 
 ```bash
 for seed in 1 2 3 4 5; do
@@ -86,7 +86,7 @@ done
 
 ## 6. OTDD dataset distance sanity check
 
-Maps to dataset-distance analysis used to contextualize transfer behavior.
+Maps to dataset-distance analysis used to contextualize transfer behavior (appendix).
 
 ```bash
 PYTHONPATH="${REPO_ROOT}" python3 "${REPO_ROOT}/run_otdd.py"
