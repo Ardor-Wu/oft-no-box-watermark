@@ -37,6 +37,7 @@ The commands in `docs/EXPERIMENTS.md` use `${REPO_ROOT}` placeholders for datase
 - Naive transfer baseline: `transfer_attack.py --no_optimization` command in section 4.
 - Repeated-seed significance checks: loop template in section 5.
 - Dataset-distance sanity check: `run_otdd.py` command in section 6.
+- Metric tables underlying the reported results: `csv_results/OFT/`.
 
 ## License
 
