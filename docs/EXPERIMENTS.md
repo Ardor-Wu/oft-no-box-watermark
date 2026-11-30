@@ -3,11 +3,11 @@
 Set the repository root before running commands:
 
 ```bash
-export REPO_ROOT="/path/to/anonymous-code"
+export REPO_ROOT="/path/to/oft-no-box-watermark"
 cd "${REPO_ROOT}"
 ```
 
-All commands below are placeholders that show the intended entry point, path style, and key options. Replace checkpoint and dataset paths with local reviewer-accessible files.
+All commands below are placeholders that show the intended entry point, path style, and key options. Replace checkpoint and dataset paths with your local files.
 
 ## 1. OFT attack: main transfer robustness curves
 

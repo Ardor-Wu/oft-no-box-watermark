@@ -1,8 +1,10 @@
-# Anonymous Code Release: Transfer-Based No-Box Attacks to Image Watermarking
+# On the Limits of Transfer-based No-box Attacks on Image Watermarking
 
-This anonymous release contains code for evaluating transfer-based no-box attacks against image watermarking models.
+Code release for the paper [On the Limits of Transfer-based No-box Attacks on Image Watermarking](https://openreview.net/forum?id=eFyizue566) by Qilong Wu and Varun Chandrasekaran, accepted to Transactions on Machine Learning Research (TMLR).
+
+This release contains code for evaluating transfer-based no-box attacks against image watermarking models.
 It includes attack entry points, surrogate/victim training code, target-method adapters, and experiment command templates.
-Datasets and most checkpoints are intentionally omitted; reviewers should provide local paths or use the placeholder commands as templates.
+Datasets and most checkpoints are intentionally omitted; provide local paths or use the placeholder commands as templates.
 
 ## Install
 
@@ -21,13 +23,13 @@ Optional components such as OTDD or method-specific packages may require additio
 ## Quickstart
 
 ```bash
-export REPO_ROOT="/path/to/anonymous-code"
+export REPO_ROOT="/path/to/oft-no-box-watermark"
 cd "${REPO_ROOT}"
 PYTHONPATH="${REPO_ROOT}" python3 transfer_attack.py --help
 PYTHONPATH="${REPO_ROOT}" python3 train_hidden.py --help
 ```
 
-The commands in `docs/EXPERIMENTS.md` use `${REPO_ROOT}` placeholders for datasets, checkpoints, and output locations. Replace those paths with reviewer-accessible local files before running full experiments.
+The commands in `docs/EXPERIMENTS.md` use `${REPO_ROOT}` placeholders for datasets, checkpoints, and output locations. Replace those paths with your local files before running full experiments.
 
 ## Mapping to paper
 
@@ -45,14 +47,13 @@ This release is provided under the Creative Commons Attribution-NonCommercial 4.
 
 ## Citation
 
-Use the following anonymous placeholder during review:
-
 ```bibtex
-@misc{anonymous2026transferwatermarking,
-  title = {Anonymous Code Release for Transfer-Based No-Box Attacks to Image Watermarking},
-  author = {Anonymous Authors},
-  year = {2026},
-  note = {Citation will be added at camera-ready}
+@article{wu2026limits,
+  title   = {On the Limits of Transfer-based No-box Attacks on Image Watermarking},
+  author  = {Wu, Qilong and Chandrasekaran, Varun},
+  journal = {Transactions on Machine Learning Research},
+  year    = {2026},
+  url     = {https://openreview.net/forum?id=eFyizue566}
 }
 ```
 
