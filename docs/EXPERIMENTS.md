@@ -67,22 +67,20 @@ PYTHONPATH="${REPO_ROOT}" python3 "${REPO_ROOT}/transfer_attack.py" \
   --results_tag paper_naive_transfer
 ```
 
-## 5. Statistical significance: repeated seeds
+## 5. Configuration-grid comparisons and resampling intervals
 
-Maps to significance tests and confidence intervals computed from repeated attack seeds (appendix).
+Maps to the configuration-grid tables: the factor analysis (Tables 1 and 5), OFT versus Hu et al.'s attack (Tables 3 and 16), and the ResNet-ResNet (RR) evaluation (Tables 2 and 22-24).
+
+The paper reports 95% percentile intervals from 10,000 resamples of the recorded per-image outcomes, not from repeated attack seeds. The outcomes are in `paper_results/`, so these commands run on a CPU in a few seconds and need no checkpoints or images:
 
 ```bash
-for seed in 1 2 3 4 5; do
-  PYTHONPATH="${REPO_ROOT}" python3 "${REPO_ROOT}/transfer_attack.py" \
-    --message_seed "${seed}" --fixed_message \
-    --sur_method hidden --vic_method trustmark \
-    --sur_checkpoint "${REPO_ROOT}/models/hidden/significance_surrogate.pth" \
-    --vic_checkpoint "${REPO_ROOT}/models/trustmark/significance_victim.pth" \
-    --sur_len 30 --vic_len 100 --size 128 --batch_size 32 \
-    --eval_dataset DB --val_dataset large_random_1k \
-    --r 0.25 --results_tag "paper_significance_seed_${seed}"
-done
+cd "${REPO_ROOT}/analysis"
+python3 standard_grid_intervals.py --check   # Tables 3 and 16
+python3 factor_contrasts.py --check          # Tables 1 and 5
+python3 rr_tables.py --check                 # Tables 2 and 22-24
 ```
+
+Each command recomputes its table and compares it with the CSV stored in `paper_results/`; without `--check` the CSV is rewritten. `paper_results/README.md` describes the evaluation protocol, every file and column, and the gradient-alignment results (Tables 10 and 11).
 
 ## 6. OTDD dataset distance sanity check
 

@@ -37,9 +37,9 @@ The commands in `docs/EXPERIMENTS.md` use `${REPO_ROOT}` placeholders for datase
 - Surrogate and victim preparation: `train_hidden.py` command in section 2.
 - Factor-importance ablations: `transfer_attack.py` sweep template in section 3.
 - Naive transfer baseline: `transfer_attack.py --no_optimization` command in section 4.
-- Repeated-seed significance checks: loop template in section 5.
+- Configuration-grid comparisons, factor analysis, RR summaries and their resampling intervals: analysis scripts in section 5, with the result tables and their mapping to the paper's tables in `paper_results/README.md`.
 - Dataset-distance sanity check: `run_otdd.py` command in section 6.
-- Metric tables underlying the reported results: `csv_results/OFT/`.
+- OFT metric tables of the earlier protocol with one victim checkpoint per configuration: `csv_results/OFT/`.
 
 ## License
 
